@@ -1,0 +1,7 @@
+sha256  file
+7b20f82deb10c9a592eff86d1d20f47f265d2869961d0bc9a4ae8c3ea9211b56  Theoretical Cartography 1; Weighted Hypergraph Formalization of Theoretical Space---Conservation Flow, Cohesive Closure, and Proof Relevance.pdf
+2c33141d6ac3d0a493fdb3b016ad6f28bf7e744145148ee25ab9e8c98948d2e4  Theoretical Cartography 2; Homological Detection of Missing Bridges---Component Criteria, Mayer--Vietoris Counting, and Obstruction Stratification.pdf
+dc82cdf80b592feec7669d74d18cde24c12f78369ba40fe250984d842f08d3c6  Theoretical Cartography 3; Criteria for Illegal Bridges---Invariant Spectra, Massey Obstructions, and Kan Duality.pdf
+936ca2e718af1a72968792578058c55019aee1bf8404075a663e09853c1d98fc  Theoretical Cartography 4; Remote Isomorphism Generator---Signature Search, Adjoint Existence, and Archive Transport.pdf
+4b9a396d80dc6e0133fd262a8569eeaf80f10d4ccfef120941c8eefd007c2fd0  Theoretical Cartography 5; Leave-One-Out Validation---Preregistered Replay Adjudication.pdf
+c1c094c8ddb3ff6cf82ff0bcdee3397fd4bdf81d28f3132baa660761527f7048  Theoretical Cartography 6; Representative Measurement of Missing Bridge Classes---Explicit Characterization of Shared-Layer Usage.pdf
