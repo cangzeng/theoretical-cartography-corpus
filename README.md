@@ -53,3 +53,10 @@ stated in the negative-information corpus stands unchanged: the run becomes a ce
 register holds at least one refuted row *and* enough escalations to form a cover. What this
 corpus adds is the series' own vocabulary for that run — the ghost-boundary reading of a
 register that refuses without registering why.
+
+## 其他语料仓 / Other corpus repositories
+
+- [axiom-dynamics-corpus](https://github.com/cangzeng/axiom-dynamics-corpus)
+- [negative-information-corpus](https://github.com/cangzeng/negative-information-corpus)
+- [constraint-failure-corpus](https://github.com/cangzeng/constraint-failure-corpus)
+- [semantic-grounding-corpus](https://github.com/cangzeng/semantic-grounding-corpus)
